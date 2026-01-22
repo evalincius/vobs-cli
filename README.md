@@ -121,4 +121,4 @@ This creates ZIP files in `.genreleases/`:
 
 ## License
 
-MIT
+TBA
